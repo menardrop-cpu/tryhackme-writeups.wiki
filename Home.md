@@ -1,7 +1,6 @@
 Welcome to the tryhackme-writeups wiki!
 
 <html><head></head><body><h1>🌐 Intro to LAN</h1>
-<hr>
 <h2>📌 Objectif de la room</h2>
 <p>Comprendre comment sont conçus les réseaux locaux (LAN), quels équipements les composent, et comment les données circulent à l'intérieur.</p>
 <hr>
