@@ -1,17 +1,17 @@
-<h1>🧱 Cours Complet : Le Modèle OSI</h1>
+<html><head></head><body><h1>🧱 Cours Complet : Le Modèle OSI</h1>
 <blockquote>
 <p>Synthèse complète pour la formation cybersécurité
 Open Systems Interconnection Model</p>
 </blockquote>
 <hr>
 <h2>Introduction : pourquoi le modèle OSI existe</h2>
-<p>Imagine que tu veux envoyer un email depuis ton PC à quelqu'un en Australie. Entre le moment où tu cliques sur &quot;envoyer&quot; et le moment où il reçoit le message, des dizaines d'opérations techniques se produisent. Des données sont découpées, encapsulées, transportées, routées, réassemblées.</p>
+<p>Imagine que tu veux envoyer un email depuis ton PC à quelqu'un en Australie. Entre le moment où tu cliques sur "envoyer" et le moment où il reçoit le message, des dizaines d'opérations techniques se produisent. Des données sont découpées, encapsulées, transportées, routées, réassemblées.</p>
 <p>Le modèle OSI est un cadre conceptuel qui découpe ce processus complexe en 7 couches indépendantes, chacune avec un rôle précis. L'objectif est double : standardiser la communication entre appareils de fabricants différents, et permettre de diagnostiquer précisément où un problème se produit.</p>
 <p>C'est le modèle de référence universel en réseau. Tout professionnel cyber doit le connaître par coeur.</p>
 <hr>
 <h2>Vue d'ensemble des 7 couches</h2>
 <pre><code>ÉMETTEUR                          RÉCEPTEUR
-
+                                  
 7. Application  ←── données ───→  7. Application
 6. Présentation                   6. Présentation
 5. Session                        5. Session
@@ -94,9 +94,9 @@ Elle gère la transmission de bout en bout entre les deux appareils. Elle décou
 Protocole orienté connexion. Il établit une connexion avant d'envoyer des données, vérifie que chaque paquet est bien reçu et retransmet ceux qui sont perdus. Fiable mais plus lent.</p>
 <p>Le handshake TCP en 3 étapes :</p>
 <ol>
-<li>SYN : &quot;Je veux me connecter&quot;</li>
-<li>SYN-ACK : &quot;OK, je t'entends, je confirme&quot;</li>
-<li>ACK : &quot;Parfait, on peut commencer&quot;</li>
+<li>SYN : "Je veux me connecter"</li>
+<li>SYN-ACK : "OK, je t'entends, je confirme"</li>
+<li>ACK : "Parfait, on peut commencer"</li>
 </ol>
 <p>Utilisé pour : HTTP, HTTPS, FTP, SSH, email</p>
 <p><strong>UDP (User Datagram Protocol)</strong>
@@ -111,6 +111,5 @@ Vitesse | Plus lent | Plus rapide
 Usage | Web, email, SSH | Streaming, jeux, DNS
 
 
-<p>Quand tu évalues la posture de sécurité d'une organisation, le modèle OSI te donne une grille de lecture systématique. Tu ne regardes pas juste &quot;est-ce qu'il y a un firewall&quot; mais &quot;à quelle couche les contrôles s'appliquent, et quelles couches sont exposées.&quot;</p>
-<p>C'est exactement ce qui différencie un consultant GRC qui comprend la technique de quelqu'un qui coche des cases.</p>
-<!-- notionvc: 029519c2-8dd9-4cf4-8c4e-5b21d6bb9bdd -->
+<p>Quand tu évalues la posture de sécurité d'une organisation, le modèle OSI te donne une grille de lecture systématique. Tu ne regardes pas juste "est-ce qu'il y a un firewall" mais "à quelle couche les contrôles s'appliquent, et quelles couches sont exposées."</p>
+<p>C'est exactement ce qui différencie un consultant GRC qui comprend la technique de quelqu'un qui coche des cases.</p></body></html>
