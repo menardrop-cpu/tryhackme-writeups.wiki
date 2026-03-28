@@ -111,3 +111,87 @@ Il faudrait configurer manuellement une IP sur chaque appareil. Impraticable à 
 4 | Acknowledge | Le serveur confirme et attribue l'IP
 
 </body></html>
+
+<html><head></head><body><h1>🔪 Le Subnetting</h1>
+<blockquote>
+<p><strong>Plateforme</strong> : TryHackMe | <strong>Parcours</strong> : Pre Security &gt; Network Fundamentals &gt; Intro to LAN
+<strong>Topic</strong> : A Primer on Subnetting</p>
+</blockquote>
+<hr>
+<h2>📌 C'est quoi le subnetting ?</h2>
+<p>Le subnetting c'est le fait de <strong>découper un réseau en sous-réseaux plus petits</strong> à l'intérieur de lui-même.</p>
+<p><strong>L'analogie du gâteau</strong>
+Tu as un gâteau à partager entre plusieurs personnes. Le gâteau c'est ton réseau IP, les parts c'est tes sous-réseaux. Le subnetting c'est toi qui décides qui reçoit quelle part, et de quelle taille.</p>
+<p><strong>Exemple concret en entreprise</strong>
+Une boîte a trois départements : Comptabilité, Finance, RH. Plutôt que de mettre tout le monde sur le même réseau, l'administrateur crée un sous-réseau par département. Chaque département est isolé des autres, comme si chacun avait son propre couloir dans le bâtiment.</p>
+<hr>
+<h2>2. Le masque de sous-réseau (Subnet Mask)</h2>
+<p>Le subnetting fonctionne grâce à un <strong>masque de sous-réseau</strong>. C'est un nombre de 4 octets (32 bits), exactement comme une adresse IP, avec des valeurs entre 0 et 255.</p>
+<p><strong>Exemples courants</strong></p>
+
+Masque | Notation CIDR | Nombre d'hôtes possibles
+-- | -- | --
+255.255.255.0 | /24 | 254
+255.255.0.0 | /16 | 65 534
+255.0.0.0 | /8 | 16 777 214
+
+
+<p>En entreprise, mélanger tous ces appareils sur un seul réseau serait à la fois inefficace et dangereux. Un capteur IoT compromis ne devrait jamais pouvoir atteindre un serveur de paie.</p>
+<hr>
+<h2>🎯 Takeaway GRC</h2>
+<p>Le subnetting est un contrôle de sécurité réseau fondamental. Dans une mission GRC ou un audit ISO 27001, voilà ce que tu regardes.</p>
+<p><strong>Questions à poser lors d'un audit</strong></p>
+<ul>
+<li>Est-ce que le réseau est segmenté ? Ou tout le monde est sur le même subnet ?</li>
+<li>Les systèmes critiques (serveurs, bases de données) sont-ils isolés des postes utilisateurs ?</li>
+<li>Le réseau WiFi invité est-il séparé du réseau interne ?</li>
+<li>La passerelle par défaut est-elle correctement sécurisée et filtrée ?</li>
+</ul>
+<p><strong>Liens avec les référentiels</strong></p>
+<ul>
+<li>ISO 27001 : contrôle A.8.20 (sécurité des réseaux) et A.8.22 (cloisonnement des réseaux)</li>
+<li>NIS2 : mesures de gestion des risques incluant la segmentation réseau comme bonne pratique obligatoire</li>
+<li>DORA : exigences sur l'isolation des systèmes critiques dans le secteur financier</li>
+</ul>
+<p>Un réseau non segmenté dans une organisation soumise à NIS2 ou DORA, c'est une non-conformité directe et un risque opérationnel majeur.</p></body></html><html><head></head><body><h1>🔪 Le Subnetting</h1>
+<blockquote>
+<p><strong>Plateforme</strong> : TryHackMe | <strong>Parcours</strong> : Pre Security &gt; Network Fundamentals &gt; Intro to LAN
+<strong>Topic</strong> : A Primer on Subnetting</p>
+</blockquote>
+<hr>
+<h2>📌 C'est quoi le subnetting ?</h2>
+<p>Le subnetting c'est le fait de <strong>découper un réseau en sous-réseaux plus petits</strong> à l'intérieur de lui-même.</p>
+<p><strong>L'analogie du gâteau</strong>
+Tu as un gâteau à partager entre plusieurs personnes. Le gâteau c'est ton réseau IP, les parts c'est tes sous-réseaux. Le subnetting c'est toi qui décides qui reçoit quelle part, et de quelle taille.</p>
+<p><strong>Exemple concret en entreprise</strong>
+Une boîte a trois départements : Comptabilité, Finance, RH. Plutôt que de mettre tout le monde sur le même réseau, l'administrateur crée un sous-réseau par département. Chaque département est isolé des autres, comme si chacun avait son propre couloir dans le bâtiment.</p>
+<hr>
+<h2>2. Le masque de sous-réseau (Subnet Mask)</h2>
+<p>Le subnetting fonctionne grâce à un <strong>masque de sous-réseau</strong>. C'est un nombre de 4 octets (32 bits), exactement comme une adresse IP, avec des valeurs entre 0 et 255.</p>
+<p><strong>Exemples courants</strong></p>
+
+Masque | Notation CIDR | Nombre d'hôtes possibles
+-- | -- | --
+255.255.255.0 | /24 | 254
+255.255.0.0 | /16 | 65 534
+255.0.0.0 | /8 | 16 777 214
+
+
+<p>En entreprise, mélanger tous ces appareils sur un seul réseau serait à la fois inefficace et dangereux. Un capteur IoT compromis ne devrait jamais pouvoir atteindre un serveur de paie.</p>
+<hr>
+<h2>🎯 Takeaway GRC</h2>
+<p>Le subnetting est un contrôle de sécurité réseau fondamental. Dans une mission GRC ou un audit ISO 27001, voilà ce que tu regardes.</p>
+<p><strong>Questions à poser lors d'un audit</strong></p>
+<ul>
+<li>Est-ce que le réseau est segmenté ? Ou tout le monde est sur le même subnet ?</li>
+<li>Les systèmes critiques (serveurs, bases de données) sont-ils isolés des postes utilisateurs ?</li>
+<li>Le réseau WiFi invité est-il séparé du réseau interne ?</li>
+<li>La passerelle par défaut est-elle correctement sécurisée et filtrée ?</li>
+</ul>
+<p><strong>Liens avec les référentiels</strong></p>
+<ul>
+<li>ISO 27001 : contrôle A.8.20 (sécurité des réseaux) et A.8.22 (cloisonnement des réseaux)</li>
+<li>NIS2 : mesures de gestion des risques incluant la segmentation réseau comme bonne pratique obligatoire</li>
+<li>DORA : exigences sur l'isolation des systèmes critiques dans le secteur financier</li>
+</ul>
+<p>Un réseau non segmenté dans une organisation soumise à NIS2 ou DORA, c'est une non-conformité directe et un risque opérationnel majeur.</p></body></html>
