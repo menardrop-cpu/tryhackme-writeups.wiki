@@ -6,7 +6,7 @@
 
 ## 🗺️ Vue d'ensemble
 
-Cette room couvre l'anatomie d'un système informatique : les composants hardware qui le constituent, leur rôle, leur interconnexion, et la séquence de démarrage complète. Comprendre ce fonctionnement est fondamental en cybersécurité — plusieurs vecteurs d'attaque ciblent directement le hardware ou le processus de boot, contournant ainsi toute protection logicielle.
+Cette room couvre l'anatomie d'un système informatique : les composants hardware qui le constituent, leur rôle, leur interconnexion, et la séquence de démarrage complète. Comprendre ce fonctionnement est fondamental en cybersécurité, plusieurs vecteurs d'attaque ciblent directement le hardware ou le processus de boot, contournant ainsi toute protection logicielle.
 
 ---
 
