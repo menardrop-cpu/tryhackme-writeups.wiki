@@ -73,5 +73,4 @@ cd - | Répertoire précédent
 <li><a href="https://gtfobins.github.io/">GTFOBins — Binaires Linux exploitables</a></li>
 <li><a href="https://www.ssi.gouv.fr/">ANSSI — Recommandations GNU/Linux</a></li>
 <li><a href="https://www.cisecurity.org/benchmark/ubuntu_linux">CIS Benchmark Ubuntu</a></li>
-</ul></body></html># 🐧 Linux CLI Basics — Wiki
 
